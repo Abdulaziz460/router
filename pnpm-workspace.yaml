@@ -19,3 +19,4 @@ packages:
   - 'e2e/solid-start/*'
   - 'e2e/vue-start/*'
   - 'e2e/eslint-plugin-start'
+trustLockfile: true
